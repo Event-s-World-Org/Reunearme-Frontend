@@ -9,11 +9,11 @@ export const DEV_ROUTES: Routes = [
     children: [
       {
         path: 'tokens',
-        loadComponent: () => import('./pages/tokens-page').then((m) => m.TokensPage),
+        loadComponent: () => import('./pages/tokens-page/tokens-page').then((m) => m.TokensPage),
       },
       {
         path: 'ui',
-        loadComponent: () => import('./pages/ui-page').then((m) => m.UiPage),
+        loadComponent: () => import('./pages/ui-page/ui-page').then((m) => m.UiPage),
       },
     ],
   },

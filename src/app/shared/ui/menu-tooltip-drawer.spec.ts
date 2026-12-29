@@ -2,7 +2,7 @@ import { Dialog } from '@angular/cdk/dialog';
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { DialogService } from './dialog/dialog.service';
-import { DrawerLayout } from './dialog/drawer-layout';
+import { DrawerLayout } from './dialog/drawer-layout/drawer-layout';
 import { Menu, MenuItem, MenuTrigger } from './menu/menu';
 import { Tooltip } from './tooltip/tooltip';
 

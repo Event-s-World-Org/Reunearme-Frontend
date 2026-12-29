@@ -1,8 +1,8 @@
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog';
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
-import { Button } from '../button/button';
-import { FIELD_CLASSES, LABEL_CLASSES } from '../form-control/field-classes';
-import { DialogLayout } from './dialog-layout';
+import { Button } from '../../button/button';
+import { FIELD_CLASSES, LABEL_CLASSES } from '../../form-control/field-classes';
+import { DialogLayout } from '../dialog-layout/dialog-layout';
 
 export interface ConfirmDialogData {
   title: string;

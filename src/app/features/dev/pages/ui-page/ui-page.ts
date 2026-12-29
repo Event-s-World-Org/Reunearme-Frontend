@@ -9,7 +9,7 @@ import {
   LucidePlus,
   LucideX,
 } from '@lucide/angular';
-import { ThemePreference, ThemeService } from '../../../core/theme';
+import { ThemePreference, ThemeService } from '../../../../core/theme';
 import {
   Avatar,
   Button,
@@ -41,8 +41,8 @@ import {
   ToastService,
   Toggle,
   Tooltip,
-} from '../../../shared/ui';
-import { DemoDrawer } from './demo-drawer';
+} from '../../../../shared/ui';
+import { DemoDrawer } from '../demo-drawer/demo-drawer';
 
 interface SampleRow {
   code: string;
