@@ -1,10 +1,10 @@
 import { NgTemplateOutlet } from '@angular/common';
 import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
-import { PageTitleService } from '../../core/seo';
-import { ThemeToggle } from '../../shared/ui';
-import { NavLink } from './nav-link';
-import { ShellActionsService } from './shell-actions';
-import { UserMenu } from './user-menu';
+import { PageTitleService } from '../../../core/seo';
+import { ThemeToggle } from '../../../shared/ui';
+import { NavLink } from '../nav-link';
+import { ShellActionsService } from '../shell-actions';
+import { UserMenu } from '../user-menu/user-menu';
 
 /**
  * Top bar of the organizer and admin shells (ORG-01, ADM-01): page title, the page's own actions

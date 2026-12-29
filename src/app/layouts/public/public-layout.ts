@@ -5,9 +5,9 @@ import { APP_NAME } from '../../core/seo';
 import { Button, DialogService, ThemeToggle } from '../../shared/ui';
 import { injectBrowserReady } from '../shared/browser-ready';
 import { LayoutAccount } from '../shared/layout-account';
-import { MAIN_CONTENT_ID } from '../shared/skip-link';
-import { SkipLink } from '../shared/skip-link';
-import { UserMenu } from '../shared/user-menu';
+import { MAIN_CONTENT_ID } from '../shared/skip-link/skip-link';
+import { SkipLink } from '../shared/skip-link/skip-link';
+import { UserMenu } from '../shared/user-menu/user-menu';
 import { PublicMenu } from './public-menu';
 import { publicLinks } from './public-links';
 

@@ -4,7 +4,7 @@ import { Router, RouterOutlet } from '@angular/router';
 import { LucideArrowLeft } from '@lucide/angular';
 import { PageTitleService } from '../../core/seo';
 import { Button, ThemeToggle } from '../../shared/ui';
-import { MAIN_CONTENT_ID, SkipLink } from '../shared/skip-link';
+import { MAIN_CONTENT_ID, SkipLink } from '../shared/skip-link/skip-link';
 
 /**
  * Participant layout (PUB-05): a minimal header with a back arrow, the page title and ☾; no

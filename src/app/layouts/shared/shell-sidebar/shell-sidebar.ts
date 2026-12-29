@@ -1,9 +1,9 @@
 import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { APP_NAME } from '../../core/seo';
-import { LayoutAccount } from './layout-account';
-import { NavLink } from './nav-link';
-import { NavList } from './nav-list';
+import { APP_NAME } from '../../../core/seo';
+import { LayoutAccount } from '../layout-account';
+import { NavLink } from '../nav-link';
+import { NavList } from '../nav-list/nav-list';
 
 /**
  * Desktop sidebar of the organizer and admin shells (ORG-01, ADM-01): logo, role label,

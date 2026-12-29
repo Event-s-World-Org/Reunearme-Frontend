@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { APP_NAME } from '../../core/seo';
 import { ThemeToggle } from '../../shared/ui';
-import { MAIN_CONTENT_ID, SkipLink } from '../shared/skip-link';
+import { MAIN_CONTENT_ID, SkipLink } from '../shared/skip-link/skip-link';
 
 /**
  * Auth layout (AUT-01..04): logo and ☾ on top, the page in a centered card that is 440 px wide on

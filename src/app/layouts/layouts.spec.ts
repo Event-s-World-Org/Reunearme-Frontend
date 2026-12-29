@@ -14,7 +14,7 @@ import { OrganizerShell } from './organizer/organizer-shell';
 import { ParticipantLayout } from './participant/participant-layout';
 import { PublicLayout } from './public/public-layout';
 import { LayoutAccount } from './shared/layout-account';
-import { MAIN_CONTENT_ID } from './shared/skip-link';
+import { MAIN_CONTENT_ID } from './shared/skip-link/skip-link';
 
 @Component({ changeDetection: ChangeDetectionStrategy.OnPush, template: '<p>Contenido</p>' })
 class StubPage {}

@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { LucideDynamicIcon } from '@lucide/angular';
-import { NavLink } from './nav-link';
+import { NavLink } from '../nav-link';
 
 /**
  * Vertical navigation (sidebars and drawers). The current page is marked with `aria-current`.

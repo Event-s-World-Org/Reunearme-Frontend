@@ -5,7 +5,7 @@ import { LucideLogOut } from '@lucide/angular';
 import { APP_NAME } from '../../core/seo';
 import { Avatar, Button, DrawerLayout, ThemeToggle } from '../../shared/ui';
 import { LayoutAccount } from '../shared/layout-account';
-import { NavList } from '../shared/nav-list';
+import { NavList } from '../shared/nav-list/nav-list';
 import { publicLinks } from './public-links';
 
 /**

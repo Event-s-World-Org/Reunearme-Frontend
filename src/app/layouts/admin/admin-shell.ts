@@ -10,10 +10,10 @@ import {
 } from '@lucide/angular';
 import { Button, DialogService } from '../../shared/ui';
 import { NavLink } from '../shared/nav-link';
-import { ShellDrawer, ShellDrawerData } from '../shared/shell-drawer';
-import { ShellSidebar } from '../shared/shell-sidebar';
-import { ShellTopbar } from '../shared/shell-topbar';
-import { MAIN_CONTENT_ID, SkipLink } from '../shared/skip-link';
+import { ShellDrawer, ShellDrawerData } from '../shared/shell-drawer/shell-drawer';
+import { ShellSidebar } from '../shared/shell-sidebar/shell-sidebar';
+import { ShellTopbar } from '../shared/shell-topbar/shell-topbar';
+import { MAIN_CONTENT_ID, SkipLink } from '../shared/skip-link/skip-link';
 
 const ADMIN_LINKS: readonly NavLink[] = [
   {

@@ -1,10 +1,10 @@
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog';
 import { ChangeDetectionStrategy, Component, Signal, inject } from '@angular/core';
 import { LucideLogOut } from '@lucide/angular';
-import { Button, DrawerLayout, ThemeToggle } from '../../shared/ui';
-import { LayoutAccount } from './layout-account';
-import { NavLink } from './nav-link';
-import { NavList } from './nav-list';
+import { Button, DrawerLayout, ThemeToggle } from '../../../shared/ui';
+import { LayoutAccount } from '../layout-account';
+import { NavLink } from '../nav-link';
+import { NavList } from '../nav-list/nav-list';
 
 export interface ShellDrawerData {
   readonly title: string;
