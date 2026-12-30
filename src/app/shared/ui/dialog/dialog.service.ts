@@ -3,7 +3,7 @@ import { createGlobalPositionStrategy } from '@angular/cdk/overlay';
 import { ComponentType } from '@angular/cdk/portal';
 import { Injectable, Injector, inject } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
-import { ConfirmDialog, ConfirmDialogData } from './confirm-dialog';
+import { ConfirmDialog, ConfirmDialogData } from './confirm-dialog/confirm-dialog';
 
 /** Default overlay look: glass-overlay panel over a dimmed backdrop (design-system.md §3.1). */
 const BASE_CONFIG: DialogConfig = {

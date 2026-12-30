@@ -6,8 +6,8 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { ThemePreference, ThemeService } from '../../../core/theme';
-import { Rgba, composite, contrastRatio, mixColors, parseColor } from '../contrast';
+import { ThemePreference, ThemeService } from '../../../../core/theme';
+import { Rgba, composite, contrastRatio, mixColors, parseColor } from '../../contrast';
 
 interface ContrastCheck {
   pair: string;

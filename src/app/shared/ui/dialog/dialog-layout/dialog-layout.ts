@@ -1,7 +1,7 @@
 import { DialogRef } from '@angular/cdk/dialog';
 import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
 import { LucideX } from '@lucide/angular';
-import { Button } from '../button/button';
+import { Button } from '../../button/button';
 
 /**
  * Frame for dialog content opened with the CDK `Dialog` (or `openDialog`): title, close

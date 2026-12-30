@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
-import { DrawerLayout } from '../../../shared/ui';
+import { DrawerLayout } from '../../../../shared/ui';
 
 /** Sample drawer content for the `/dev/ui` showcase (shape of the public ☰ menu, PUB-09). */
 @Component({
